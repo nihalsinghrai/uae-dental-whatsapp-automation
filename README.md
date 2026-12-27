@@ -1,5 +1,7 @@
 # UAE Dental Clinic WhatsApp Booking Bot
 
+Built by **Nihal Singh Rai**, Automation Developer · [Portfolio](https://nihalsinghrai.github.io) · [GitHub](https://github.com/nihalsinghrai) · [LinkedIn](https://www.linkedin.com/in/nihalsinghrai/)
+
 Patients message your clinic on WhatsApp, and this n8n workflow takes care of the rest: booking a slot, asking the admin to confirm, answering common questions, and flagging emergencies. Google Sheets holds the data and Google Calendar holds the appointments. It works in both English and Arabic, and the repo includes a ready-to-copy Sheets template so you don't start from scratch.
 
 **بوت حجز المواعيد عبر واتساب لعيادات الأسنان في الإمارات**
